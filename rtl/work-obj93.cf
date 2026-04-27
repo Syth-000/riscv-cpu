@@ -1,0 +1,4 @@
+v 4
+file . "smoke.vhd" "0a11dbffdcaa4680c4c21f94835c655158230e14" "20260427223139.711":
+  entity smoke at 1( 0) + 0 on 11;
+  architecture rtl of smoke at 6( 72) + 0 on 12;
